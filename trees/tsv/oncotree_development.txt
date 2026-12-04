@@ -49,7 +49,7 @@ SGAD	Black	Sweat Gland Adenocarcinoma	Skin Cancer, Non-Melanoma	C1883403	C3682	S
 APAD	SaddleBrown	Appendiceal Adenocarcinoma	Appendiceal Cancer	C0238003	C7718	Bowel	BOWEL
 PTPR	Gray	Papillary Tumor of the Pineal Region	Pineal Tumor	C2985219	C92624	CNS/Brain	PINT
 PINT	Gray	Pineal Tumor	Pineal Tumor	C1412004	C3328	CNS/Brain	BRAIN
-PVMF	LightSalmon	Polycythaemia Vera Myelofibrosis	Myeloproliferative Neoplasms			Hematopoietic	PV
+PVMF	LightSalmon	Polycythemia Vera Myelofibrosis	Myeloproliferative Neoplasms			Hematopoietic	PV
 PV	LightSalmon	Polycythemia Vera	Myeloproliferative Neoplasms	C0032463	C3336	Hematopoietic	CMPN
 HS	LightSalmon	Histiocytic Sarcoma	Histiocytosis			Hematopoietic	HN
 HDCN	LightSalmon	Histiocytic and Dendritic Cell Neoplasms	Histiocytosis	C0019618	C3106	Hematopoietic	MYELOID
@@ -65,7 +65,7 @@ PCAECTCL	LimeGreen	Primary Cutaneous CD8 Positive Aggressive Epidermotropic Cyto
 ULM	PeachPuff	Uterine Leiomyoma	Uterine Sarcoma	C0042133	C3434	Uterus	USMT
 BRAIN	Gray	CNS/Brain	CNS/Brain Cancer	C3714787	C12438	Tissue	TISSUE
 CTAAP	SaddleBrown	Colonic Type Adenocarcinoma of the Appendix	Appendiceal Cancer			Bowel	APAD
-EMCHS	White	Extraskeletal Myxoid Chondrosarcoma	Bone Cancer	C1275278	C27502	Bladder/Urinary Tract	CHS
+EMCHS	White	Extraskeletal Myxoid Chondrosarcoma	Bone Cancer	C1275278	C27502	Bone	CHS
 CHS	White	Chondrosarcoma	Bone Cancer	C0008479	C2946	Bone	BONE
 TISSUE		Tissue		C0040300	C12801		
 ULMS	PeachPuff	Uterine Leiomyosarcoma	Uterine Sarcoma	C0280631	C6340	Uterus	USMT
@@ -77,7 +77,7 @@ HHV8DLBCL	LightSalmon	KSHV/HHV8 Positive DLBCL	B-Cell Lymphoid Proliferations an
 PCATCL	LimeGreen	Primary Cutaneous Acral CD8 Positive T-Cell Lymphoproliferative Disorder	T-Cell and NK-Cell Lymphoid Proliferations and Lymphomas	C4528220	C139023	Hematopoietic	PCTLPL
 TAC	SaddleBrown	Tubular Adenoma of the Colon	Tubular Adenoma of the Colon			Bowel	BOWEL
 GCCAP	SaddleBrown	Goblet Cell Adenocarcinoma of the Appendix	Appendiceal Cancer	C0205695		Bowel	APAD
-MCHS	White	Mesenchymal Chondrosarcoma	Bone Cancer	C1708980	C53493	Bladder/Urinary Tract	CHS
+MCHS	White	Mesenchymal Chondrosarcoma	Bone Cancer	C1708980	C53493	Bone	CHS
 PPTID	Gray	Pineal Parenchymal Tumor of Intermediate Differentiation	Pineal Tumor	C1367859	C6967	CNS/Brain	PINT
 SFTCNS	Gray	Solitary Fibrous Tumor of the Central Nervous System	CNS Cancer			CNS/Brain	MNGT
 MNGT	Gray	Meningothelial Tumor	CNS Cancer	C0025284	C3229	CNS/Brain	BRAIN
@@ -90,8 +90,8 @@ HEAD_NECK	DarkRed	Head and Neck	Head and Neck Cancer	C0460004	C12418	Tissue	TISS
 BLL11Q	LimeGreen	High-Grade B-Cell Lymphoma with 11q Aberration	B-Cell Lymphoid Proliferations and Lymphomas	C4330613	C131911	Hematopoietic	LBL
 MAAP	SaddleBrown	Mucinous Adenocarcinoma of the Appendix	Appendiceal Cancer	C1706832	C43558	Bowel	APAD
 PINC	Gray	Pineocytoma	Pineal Tumor	C0917890	C6966	CNS/Brain	PINT
-MYCHS	White	Myxoid Chondrosarcoma	Bone Cancer	C0334551	C4303	Bladder/Urinary Tract	CHS
-HMBL	Gray	Hemangioblastoma	Miscellaneous Brain Tumor	C0206734	C3801	CNS/Brain	MBT
+MYCHS	White	Myxoid Chondrosarcoma	Bone Cancer	C0334551	C4303	Bone	CHS
+HMBL	Gray	Hemangioblastoma	Miscellaneous Brain Tumor	C0206734	C3801	CNS/Brain	VT
 MBT	Gray	Miscellaneous Brain Tumor	Miscellaneous Brain Tumor	C1334936	C6974	CNS/Brain	BRAIN
 STAD	LightSkyBlue	Stomach Adenocarcinoma	Esophagogastric Cancer	C0278701	C4004	Esophagus/Stomach	EGC
 EGC	LightSkyBlue	Esophagogastric Adenocarcinoma	Esophagogastric Cancer	C1332166	C9296	Esophagus/Stomach	STOMACH
@@ -108,7 +108,7 @@ LUNG	Gainsboro	Lung	Lung Cancer	C0024109	C12468	Tissue	TISSUE
 SRAP	SaddleBrown	Signet Ring Cell Type of the Appendix	Appendiceal Cancer	C1711320	C43554	Bowel	APAD
 HGBCL	LimeGreen	High-Grade B-Cell Lymphoma, NOS	B-Cell Lymphoid Proliferations and Lymphomas	C0456863	C80291	Hematopoietic	LBL
 MPALKMT2A	LightSalmon	Mixed-Phenotype Acute Leukemia with KMT2A Rearrangement	Leukemia	C2826048	C82203	Hematopoietic	ALALDGA
-NPTLTFH	LimeGreen	Nodal  T-Follicular Helper Cell Lymphoma, NOS	T-Cell and NK-Cell Lymphoid Proliferations and Lymphomas	C4528209	C168778	Hematopoietic	FTCL
+NPTLTFH	LimeGreen	Nodal T-Follicular Helper Cell Lymphoma, NOS	T-Cell and NK-Cell Lymphoid Proliferations and Lymphomas	C4528209	C168778	Hematopoietic	FTCL
 USTUMP	PeachPuff	Uterine Smooth Muscle Tumor of Uncertain Malignant Potential	Uterine Sarcoma	C1519864	C40177	Uterus	USMT
 CCHDM	White	Conventional Type Chordoma	Bone Cancer			Bone	CHDM
 MLYM	Gray	Malignant Lymphoma	Miscellaneous Brain Tumor	C0024299	C3208	CNS/Brain	MBT
@@ -160,7 +160,7 @@ SPB	LightSalmon	Solitary Plasmacytoma of Bone	B-Cell Lymphoid Proliferations and
 HNNE	DarkRed	Head and Neck Neuroendocrine Carcinoma	Head and Neck Cancer			Head and Neck	OHNCA
 SBMOV	LightBlue	Serous Borderline Ovarian Tumor, Micropapillary	Ovarian Cancer			Ovary/Fallopian Tube	OVT
 ACML	LightSalmon	Myelodysplastic/Myeloproliferative Neoplasm with Neutrophilia	Myelodysplastic/Myeloproliferative Neoplasms	C1292772	C3519	Hematopoietic	MDS/MPN
-AMLRARA	LightSalmon	APL with a  Variant RARA translocation	Leukemia	C2825128	C36055	Hematopoietic	APLPMLRARA
+AMLRARA	LightSalmon	APL with a Variant RARA translocation	Leukemia	C2825128	C36055	Hematopoietic	APLPMLRARA
 ASTR	Gray	Astrocytoma, IDH-Mutant	Glioma	C0004114	C60781	CNS/Brain	ADIFG
 DIFG	Gray	Diffuse Glioma	Glioma			CNS/Brain	GGNT
 MIDD	LightSalmon	Monoclonal Immunoglobulin Deposition Diseases	B-Cell Lymphoid Proliferations and Lymphomas	C2939462 	C7151	Hematopoietic	DMID
@@ -228,7 +228,7 @@ MPTLD	LimeGreen	Monomorphic PTLD (B- and T-/NK-cell types)	Posttransplant Lympho
 BTBOV	LightBlue	Brenner Tumor, Borderline	Ovarian Cancer			Ovary/Fallopian Tube	BTOV
 BLLBCRABL1L	LimeGreen	B-Lymphoblastic Leukemia/Lymphoma with BCR-ABL1 Like Features	B-Cell Lymphoid Proliferations and Lymphomas	C4329382	C129787	Hematopoietic	BLL
 VPDC	Purple	Poorly Differentiated Vaginal Carcinoma	Vaginal Cancer			Vulva/Vagina	VULVA
-EGCT	Black	Extra Gonadal Germ Cell Tumor	Germ Cell Tumor			Other	OTHER
+EGCT	Black	Extragonadal Germ Cell Tumor	Germ Cell Tumor			Other	OTHER
 GBASC	Green	Adenosquamous Carcinoma of the Gallbladder	Hepatobiliary Cancer			Biliary Tract	GBC
 HGNES	LightSkyBlue	High-Grade Neuroendocrine Carcinoma of the Stomach	Gastrointestinal Neuroendocrine Tumors of the Esophagus/Stomach			Esophagus/Stomach	GINETES
 SEBA	Black	Sebaceous Carcinoma	Skin Cancer, Non-Melanoma	C0206684	C40310	Skin	SKIN
@@ -291,7 +291,7 @@ UCCC	PeachPuff	Uterine Clear Cell Carcinoma	Endometrial Cancer	C1332912	C6344	Ut
 NCCRCC	Orange	Renal Non-Clear Cell Carcinoma	Renal Cell Carcinoma			Kidney	RCC
 BPSCC	Blue	Basaloid Penile Squamous Cell Carcinoma	Penile Cancer	C1332462	C6980	Penis	PSCC
 UCA	Yellow	Urethral Cancer	Bladder Cancer	C0700101	C9106	Bladder/Urinary Tract	BLADDER
-PTCL	LimeGreen	Peripheral T-Cell lymphoma, NOS	Mature T and NK Neoplasms	C0079774	C4340	Hematopoietic	OPTL
+PTCL	LimeGreen	Peripheral T-Cell Lymphoma, NOS	Mature T and NK Neoplasms	C0079774	C4340	Hematopoietic	OPTL
 MEL	Black	Melanoma	Melanoma	C0025202	C3224	Skin	SKIN
 UA	Yellow	Urachal Adenocarcinoma	Bladder Cancer	C1511204	C39843	Bladder/Urinary Tract	URCA
 UDDC	PeachPuff	Uterine Dedifferentiated Carcinoma	Endometrial Cancer			Uterus	UCEC
@@ -512,7 +512,7 @@ EATL	LightSalmon	Enteropathy-Associated T-Cell Lymphoma	Mature T and NK Neoplasm
 UUC	PeachPuff	Uterine Undifferentiated Carcinoma	Endometrial Cancer	C0850327	C6345	Uterus	UCEC
 AWDNET	SaddleBrown	Well-Differentiated Neuroendocrine Tumor of the Appendix	Gastrointestinal Neuroendocrine Tumor	C3272767	C96422	Bowel	GINET
 OSOS	White	Osteoblastic Osteosarcoma	Bone Cancer	C1704328	C53953	Bone	OS
-ASTB	Gray	Astroblastoma, MN1- altered	Miscellaneous Neuroepithelial Tumor	C0334587	C4324	CNS/Brain	CAG
+ASTB	Gray	Astroblastoma, MN1-altered	Miscellaneous Neuroepithelial Tumor	C0334587	C4324	CNS/Brain	CAG
 ESMM	LightSkyBlue	Mucosal Melanoma of the Esophagus	Melanoma	C1333460	C5707	Esophagus/Stomach	STOMACH
 OUTT	PeachPuff	Other Uterine Tumor	Endometrial Cancer			Uterus	UTERUS
 BLLHYPER	LimeGreen	B-Lymphoblastic Leukemia/Lymphoma with High Hyperdiploidy	B-Cell Lymphoid Proliferations and Lymphomas	C2698311	C80335	Hematopoietic	BLL
@@ -546,11 +546,11 @@ GSARC	Gray	Gliosarcoma	Glioma	C0206726	C3796	CNS/Brain	GB
 THPD	Teal	Poorly Differentiated Thyroid Cancer	Thyroid Cancer	C1266050	C6040	Thyroid	THYROID
 MTSCC	Orange	Renal Mucinous Tubular Spindle Cell Carcinoma	Renal Cell Carcinoma	C1513719	C39807	Kidney	NCCRCC
 MASC	HotPink	Metaplastic Adenosquamous Carcinoma	Breast Cancer	C1510796	C40361	Breast	EMBC
-PTAD	Gray	Pituitary Adenoma/Pituitary Neuroendocrine Tumor 	Sellar Tumor	C0032000	C3329	CNS/Brain	SELT
+PTAD	Gray	Pituitary Adenoma/Pituitary Neuroendocrine Tumor	Sellar Tumor	C0032000	C3329	CNS/Brain	SELT
 STMYEC	LightYellow	Soft Tissue Myoepithelial Carcinoma	Soft Tissue Sarcoma	C0334699	C7596	Soft Tissue	SOFT_TISSUE
 LGT	Green	Lacrimal Gland Tumor	Lacrimal Gland Tumor			Eye	EYE
 MRC	Orange	Renal Medullary Carcinoma	Renal Cell Carcinoma	CL448379		Kidney	NCCRCC
-EBOV	LightBlue	Endometrioid Borderlin Ovarian Tumor	Ovarian Cancer	C0334338	C7983	Ovary/Fallopian Tube	OVT
+EBOV	LightBlue	Endometrioid Borderline Ovarian Tumor	Ovarian Cancer	C0334338	C7983	Ovary/Fallopian Tube	OVT
 THME	Teal	Medullary Thyroid Cancer	Thyroid Cancer	C0238462	C3879	Thyroid	THYROID
 ISMCL	LimeGreen	In Situ Mantle Cell Neoplasia	B-Cell Lymphoid Proliferations and Lymphomas	C4527429	C138191	Hematopoietic	MCL
 MCL	LimeGreen	Mantle Cell Lymphoma	B-Cell Lymphoid Proliferations and Lymphomas	C0334634	C4337	Hematopoietic	MBN
@@ -642,7 +642,7 @@ DCS	LightYellow	Dendritic Cell Sarcoma	Soft Tissue Sarcoma	C1334030	C9294	Soft T
 CNL	LightSalmon	Chronic Neutrophilic Leukemia	Myeloproliferative Neoplasms	C0023481	C3179	Hematopoietic	MPN
 UPA	Yellow	Urothelial Papilloma	Bladder Cancer			Bladder/Urinary Tract	BLADDER
 OSMAD	LightBlue	Ovarian Seromucinous Adenoma	Ovarian Cancer			Ovary/Fallopian Tube	OVT
-LAMN	SaddleBrown	Low-grade Appendiceal Mucinous Neoplasm	Appendiceal Cancer			Bowel	BOWEL
+LAMN	SaddleBrown	Low-Grade Appendiceal Mucinous Neoplasm	Appendiceal Cancer			Bowel	BOWEL
 OAT	Teal	Oncocytic Adenoma of the Thyroid	Thyroid Cancer			Thyroid	THYROID
 HDCS	LightYellow	Histiocytic Dendritic Cell Sarcoma	Soft Tissue Sarcoma	C0334663	C27349	Soft Tissue	DCS
 VOEC	Purple	Embryonal Carcinoma	Germ Cell Tumor			Vulva/Vagina	VGCT
@@ -696,7 +696,7 @@ BFN	HotPink	Breast Fibroepithelial Neoplasms	Breast Sarcoma	C1511309	C40405	Brea
 ETANTR	Gray	Embryonal Tumor with Multilayered Rosettes	Embryonal Tumor	C0700367	C4915	CNS/Brain	OCNSET
 PCNSL	LimeGreen	Primary Large B-Cell Lymphoma of The CNS	B-Cell Lymphoid Proliferations and Lymphomas	C0280803	C9301	Hematopoietic	PLBIPS
 MGCT	Red	Mixed Germ Cell Tumor	Germ Cell Tumor	C1336720	C6347	Testis	NSGCT
-MGUSIGA	LimeGreen	IgA Monoclonal Gammopathy of Undetemined Significance	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	NMGUSIGM
+MGUSIGA	LimeGreen	IgA Monoclonal Gammopathy of Undetermined Significance	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	NMGUSIGM
 SBC	SaddleBrown	Small Bowel Cancer	Small Bowel Cancer	C0238196	C7724	Bowel	BOWEL
 PD	HotPink	Paget Disease of the Nipple	Breast Cancer	C1704323	C3301	Breast	DCIS
 WT	Orange	Wilms' Tumor	Wilms Tumor	CL343552		Kidney	KIDNEY
@@ -802,7 +802,7 @@ MPRDS	LightSalmon	Myeloid Proliferations Related to Down Syndrome	Leukemia	C2826
 CABC	Teal	Cervical Adenoid Basal Carcinoma	Cervical Cancer	C1516403	C40213	Cervix	CERVIX
 SKLMM	Black	Lentigo Maligna Melanoma	Melanoma	C2739810	C9151	Skin	MEL
 CHBL	White	Chondroblastoma	Bone Cancer	C0008441	C2945	Bone	BONE
-CCM	Gray	Clear cell Meningioma	CNS Cancer	C0431121	C4722	CNS/Brain	MNGT
+CCM	Gray	Clear Cell Meningioma	CNS Cancer	C0431121	C4722	CNS/Brain	MNGT
 LAIS	Gainsboro	Lung Adenocarcinoma In Situ	Non-Small Cell Lung Cancer			Lung	LUNG
 GNC	Gray	Gangliocytoma	Glioma	CL378224	C6934	CNS/Brain	GNT
 GEJ	LightSkyBlue	Adenocarcinoma of the Gastroesophageal Junction	Esophagogastric Cancer	C1332166	C9296	Esophagus/Stomach	EGC
@@ -818,7 +818,7 @@ GNG	Gray	Ganglioglioma	Glioma	C0206716	C3788	CNS/Brain	GNT
 PAMPCA	Purple	Pancreatobiliary Ampullary Carcinoma	Ampullary Cancer			Ampulla of Vater	AMPCA
 MLADS	LightSalmon	Myeloid Leukemia Associated with Down Syndrome	Leukemia	C2825149	C43223	Hematopoietic	MPRDS
 PLEMESO	Blue	Pleural Mesothelioma, Epithelioid Type	Mesothelioma			Pleura	 PLMESO
-DDCHS	White	Dedifferentiated Chondrosarcoma	Bone Cancer	C0862878	C6476	Bladder/Urinary Tract	CHS
+DDCHS	White	Dedifferentiated Chondrosarcoma	Bone Cancer	C0862878	C6476	Bone	CHS
 PPM	Gray	Papillary Meningioma	CNS Cancer	C3163622	C3904	CNS/Brain	MNGT
 ALUCA	Gainsboro	Atypical Lung Carcinoid	Non-Small Cell Lung Cancer	C1708766	C45551	Lung	LNET
 SKCN	Black	Congenital Nevus	Melanoma	C1318558	C3944	Skin	MEL
@@ -968,19 +968,19 @@ BLLHYPOHH	LimeGreen	B-Lymphoblastic Leukemia/Lymphoma With Hypodiploidy, High Hy
 BLLETV6RUNX1LF	LimeGreen	B-Lymphoblastic Leukemia/Lymphoma with ETV6-RUNX1 Like Features	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	BLL
 BLLTCF3HLF	LimeGreen	B-Lymphoblastic Leukemia/Lymphoma with TCF3-HLF Fusion	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	BLL
 BLLODGA	LimeGreen	B-Lymphoblastic Leukemia/Lymphoma with Other Defined Genetic Alterations	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	BLL
-BLLDUX4	LimeGreen	B-Lymphoblastic Leukemia with DUX4 Rearrangment	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	BLLODGA
-BLLMEF2D	LimeGreen	B-Lymphoblastic Leukemia with MEF2D Rearrangment	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	BLLODGA
-BLLZNF384	LimeGreen	B-Lymphoblastic Leukemia with ZNF384 Rearrangment	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	BLLODGA
+BLLDUX4	LimeGreen	B-Lymphoblastic Leukemia with DUX4 Rearrangement	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	BLLODGA
+BLLMEF2D	LimeGreen	B-Lymphoblastic Leukemia with MEF2D Rearrangement	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	BLLODGA
+BLLZNF384	LimeGreen	B-Lymphoblastic Leukemia with ZNF384 Rearrangement	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	BLLODGA
 BLLPAX5ALT	LimeGreen	B-Lymphoblastic Leukemia with PAX5alt	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	BLLODGA
 BLLPAX5P80R	LimeGreen	B-Lymphoblastic Leukemia with PAX5 p.P80R	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	BLLODGA
-BLLNUTM1	LimeGreen	B-Lymphoblastic Leukemia with NUTM1 Rearrangment	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	BLLODGA
-BLLMYC	LimeGreen	B-Lymphoblastic Leukemia with MYC Rearrangment	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	BLLODGA
+BLLNUTM1	LimeGreen	B-Lymphoblastic Leukemia with NUTM1 Rearrangement	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	BLLODGA
+BLLMYC	LimeGreen	B-Lymphoblastic Leukemia with MYC Rearrangement	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	BLLODGA
 MBLCLL	LimeGreen	Monoclonal B-Cell Lymphocytosis, Chronic Lymphocytic Leukemia Type	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	MCBCL
 MBLLCCBE	LimeGreen	Monoclonal B-Cell Lymphocytosis, Low Count or Clonal B-Cell Expansion (Chronic Lymphocytic Leukemia / Small Lymphocytic Lymphoma Type)	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	MBLCLL
 MBLNCLLT	LimeGreen	Monoclonal B-Cell Lymphocytosis, Non-Chronic Lymphocytic Leukemia Type	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	MCBCL
 SBLPN	LimeGreen	Splenic B-Cell Lymphoma/Leukemia with Prominent Nucleoli	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	SBLU
-IGMLLWM	LimeGreen	IgM-Type Lymphoplasmacytic Lymphoma/ Waldenstrom Macroglobulinaemia	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	WM
-NIGMLLWM	LimeGreen	Non-IgM-Type Lymphoplasmacytic Lymphoma/ Waldenstrom Macroglobulinaemia	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	WM
+IGMLLWM	LimeGreen	IgM-Type Lymphoplasmacytic Lymphoma/Waldenstrom Macroglobulinemia	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	WM
+NIGMLLWM	LimeGreen	Non-IgM-Type Lymphoplasmacytic Lymphoma/Waldenstrom Macroglobulinemia	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	WM
 IPSID	LimeGreen	Immunoproliferative Small Intestinal Disease (Alpha Heavy Chain Disease)	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	EMALT
 PCMZL	LimeGreen	Primary Cutaneous Marginal Zone Lymphoma	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	MZL
 PCMZLHC	LimeGreen	Primary Cutaneous Marginal Zone Lymphoma, Heavy Chain Class-Switched Form (IgG+, IgA+, or IgE+)	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	PCMZL
@@ -1039,7 +1039,6 @@ MBLHD	Gray	Medulloblastomas, Histologically Defined	Embryonal Tumor			CNS/Brain	
 PDIFLG	Gray	Pediatric-Type Diffuse Low-Grade Glioma	Gliomas, Glioneuronal Tumors, and Neuronal Tumors			CNS/Brain	DIFG
 OCNSET	Gray	Other CNS Embryonal Tumors	Embryonal Tumor			CNS/Brain	EMBT
 DMTSMARCB1	Gray	Desmoplastic Myxoid Tumor of The Pineal Region, SMARCB1-Mutant	Pineal Tumor			CNS/Brain	PINT
-TSTM	Gray	Teratoma with Somatic-Type Malignancy	Germ Cell Tumor			CNS/Brain	BGCT
 PTB	Gray	Pituitary Blastoma	Sellar Tumor			CNS/Brain	SELT
 PFN	Gray	Plexiform Neurofibroma	Cranial and Paraspinal Nerve Tumors			Peripheral Nervous System	NFIB
 PN	Gray	Perineurioma	Cranial and Paraspinal Nerve Tumors			Peripheral Nervous System	CPSNT
@@ -1053,10 +1052,9 @@ MMC	Gray	Meningeal Melanocytosis	Melanocytic Tumors			CNS/Brain	DMMN
 MMM	Gray	Meningeal Melanomatosis	Melanocytic Tumors			CNS/Brain	DMMN
 MNMT	Gray	Mesenchymal, Non-Meningothelial Tumors Involving the CNS	Mesenchymal, Non-Meningothelial Tumors			CNS/Brain	BRAIN
 VT	Gray	Vascular Tumors	Mesenchymal, Non-Meningothelial Tumors			CNS/Brain	MNMT
-CVH	Gray	Cavernous Haemangioma	Mesenchymal, Non-Meningothelial Tumors			CNS/Brain	VT
-CPH	Gray	Capillary Haemangioma	Mesenchymal, Non-Meningothelial Tumors			CNS/Brain	VT
+CVH	Gray	Cavernous Hemangioma	Mesenchymal, Non-Meningothelial Tumors			CNS/Brain	VT
+CPH	Gray	Capillary Hemangioma	Mesenchymal, Non-Meningothelial Tumors			CNS/Brain	VT
 AVM	Gray	Arteriovenous Malformation	Mesenchymal, Non-Meningothelial Tumors			CNS/Brain	VT
-HB	Gray	Haemangioblastoma	Mesenchymal, Non-Meningothelial Tumors			CNS/Brain	VT
 TUD	Gray	Tumors of Uncertain Differentiation	Mesenchymal, Non-Meningothelial Tumors			CNS/Brain	MNMT
 IMTFET-CREB	Gray	Intracranial Mesenchymal Tumor, FET-CREB Fusion-Positive	Mesenchymal, Non-Meningothelial Tumors			CNS/Brain	TUD
 PIS	Gray	Primary Intracranial Sarcoma, DICER1-Mutant	Mesenchymal, Non-Meningothelial Tumors			CNS/Brain	TUD
@@ -1100,7 +1098,7 @@ MDSEB	LightSalmon	Myelodysplastic Neoplasm with Increased Blasts	Myeloid Prolife
 MDSEB1	LightSalmon	Myelodysplastic Neoplasm with Increased Blasts-1	Myeloid Proliferations and Neoplasms	C1318550	C7167	Hematopoietic	MDSEB
 MDSEB2	LightSalmon	Myelodysplastic Neoplasm with Increased Blasts-2	Myeloid Proliferations and Neoplasms	C1318551	C7168	Hematopoietic	MDSEB
 NCMLTBP	LightSalmon	Non-CML Type MPN Blast Phase	Myeloproliferative Neoplasms			Hematopoietic	CMPN
-CMLBP	LightSalmon	CML Blast Phase 	Leukemia			Hematopoietic	CML
+CMLBP	LightSalmon	CML Blast Phase	Leukemia			Hematopoietic	CML
 CMLCP	LightSalmon	CML Chronic Phase	Leukemia			Hematopoietic	CML
 CMPN	LightSalmon	Non-CML Type Classical MPN	Myeloproliferative Neoplasms			Hematopoietic	MPN
 CFL	LimeGreen	Classic Follicular Lymphoma	B-Cell Lymphoid Proliferations and Lymphomas			Hematopoietic	FL
@@ -1110,7 +1108,7 @@ APHGD	SaddleBrown	Adenomatous Polyp, High-Grade Dysplasia	Precursor Lesions			Bo
 ADH	HotPink	Atypical Ductal Hyperplasia	Precursor Lesions			Breast	BRPRE
 ALH	HotPink	Atypical Lobular Hyperplasia	Precursor Lesions			Breast	BRPRE
 CCLFEA	HotPink	Columnar Cell Lesions, Including Flat Epithelial Atypia	Precursor Lesions			Breast	BRPRE
-PANIN	Purple	Pancreatic Intraepithelial Neoplasia 	Precursor Lesions			Pancreas	PPRE
+PANIN	Purple	Pancreatic Intraepithelial Neoplasia	Precursor Lesions			Pancreas	PPRE
 HGPIN	Cyan	High-Grade Prostatic Intraepithelial Neoplasia	Precursor Lesions			Prostate	PRPRE
 LSIL	Teal	Low-Grade Squamous Intraepithelial Lesion	Precursor Lesions			Cervix	CPRE
 CIN1	Teal	Cervical Intraepithelial Neoplasia, Grade 1	Precursor Lesions			Cervix	LSIL
@@ -1155,9 +1153,9 @@ GCTST	LightYellow	Giant Cell Tumor of Soft Parts	Soft Tissue Sarcoma			Soft Tiss
 SSCNNOS	LightYellow	Spindle Cell Neoplasm, NOS	Soft Tissue Sarcoma			Soft Tissue	SOFT_TISSUE
 BSCNNOS	White	Spindle Cell Neoplasm, NOS	Bone Cancer			Bone	BONE
 OSCNNOS	Black	Spindle Cell Neoplasm, NOS	Cancer of Unknown Primary			Other	CUP
-UCMONOS	PeachPuff	Carcinoma of Mullerian origin, NOS	Mullerian Carcinoma			Uterus	UTERUS
-CCMONOS	Teal	Carcinoma of Mullerian origin, NOS	Mullerian Carcinoma			Cervix	CERVIX
-OCMONOS	LightBlue	Carcinoma of Mullerian origin, NOS	Mullerian Carcinoma			Ovary/Fallopian Tube	OVARY
+UCMONOS	PeachPuff	Carcinoma of Mullerian Origin, NOS	Mullerian Carcinoma			Uterus	UTERUS
+CCMONOS	Teal	Carcinoma of Mullerian Origin, NOS	Mullerian Carcinoma			Cervix	CERVIX
+OCMONOS	LightBlue	Carcinoma of Mullerian Origin, NOS	Mullerian Carcinoma			Ovary/Fallopian Tube	OVARY
 CMTCT	Black	Cutaneous Melanocytic Tumor With CRTC1-TRIM11 Fusion	Skin Cancer, Non-Melanoma			Skin	SKIN
 APLGD	SaddleBrown	Adenomatous Polyp, Low-Grade Dysplasia	Precursor Lesions			Bowel	BPRE
 PRELGD	LightSkyBlue	Gastric Glandular Intraepithelial Neoplasia, Low-Grade	Precursor Lesions			Esophagus/Stomach	EPRE
@@ -1166,3 +1164,4 @@ CGINL	SaddleBrown	Colorectal Glandular Intraepithelial Neoplasia, Low Grade	Prec
 CGINH	SaddleBrown	Colorectal Glandular Intraepithelial Neoplasia, High Grade	Precursor Lesions			Bowel	BPRE
 NIPCH	Yellow	Non-Invasive Papillary Urothelial Carcinoma, High-Grade	Precursor Lesions			Bladder/Urinary Tract	BUPRE
 GIDH	Gray	Glioma, IDH-Mutant	Glioma			CNS/Brain	ADIFG
+BLLRGA	LimeGreen	B-Lymphoblastic Leukemia/Lymphoma with Recurrent Genetic Abnormalities	B-Lymphoblastic Leukemia/Lymphoma			Hematopoietic	BLL
