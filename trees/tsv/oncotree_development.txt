@@ -1164,3 +1164,4 @@ CGINL	SaddleBrown	Colorectal Glandular Intraepithelial Neoplasia, Low Grade	Prec
 CGINH	SaddleBrown	Colorectal Glandular Intraepithelial Neoplasia, High Grade	Precursor Lesions			Bowel	BPRE
 NIPCH	Yellow	Non-Invasive Papillary Urothelial Carcinoma, High-Grade	Precursor Lesions			Bladder/Urinary Tract	BUPRE
 GIDH	Gray	Glioma, IDH-Mutant	Glioma			CNS/Brain	ADIFG
+BLLRGA	LimeGreen	B-Lymphoblastic Leukemia/Lymphoma with Recurrent Genetic Abnormalities	B-Lymphoblastic Leukemia/Lymphoma			Hematopoietic	BLL
